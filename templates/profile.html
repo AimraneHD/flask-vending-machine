@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Profile</title>
+</head>
+<body>
+    <h1>Personal Dashboard</h1>
+    <p>Welcome to your secure profile, {{ name }}!</p>
+
+    <h3>Your notifications:</h3>
+    <ul>
+        {% for message in messages %}
+            <li>{{ message }}</li>
+        {% endfor %}
+    </ul>
+    <ul>
+        {% if name == "Admin" %}
+            <button style="color: red;">Secret Admin Settings</button>
+        {% else %}
+            <p><em>Regular user account</em></p>
+        {% endif %}
+
+        <br><br>
+
+        <a href="/">Log out (Go back to Homepage)</a>
+    </ul>
+</body>
+</html>

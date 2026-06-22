@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>The vending machine</title>
+        <link rel="stylesheet" href="{{url_for('static', filename = 'style.css') }}">
+    </head>
+    <body>
+        <h1>Welcome to the vending machine, {{ name }}!</h1>
+
+        <form method="POST">
+            <label>What would you like today? ('soda' or 'chips')</label>
+            <input type="text" name="user_choice">
+            <button type="submit">Submit</button>
+        </form>
+    </body>
+</html>
